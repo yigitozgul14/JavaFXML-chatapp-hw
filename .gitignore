@@ -1,0 +1,19 @@
+# NetBeans / Ant outputs
+build/
+dist/
+nbproject/private/
+
+# Logs and temp
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IntelliJ / VSCode
+.idea/
+.vscode/
+*.iml
+
+nul

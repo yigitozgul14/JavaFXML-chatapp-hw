@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="advancejavaproject2.ChatFXMLController">
+   <left>
+      <TextArea fx:id="txtAreaChat" editable="false" wrapText="true" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </TextArea>
+   </left>
+   <right>
+      <ListView fx:id="lvwChat" onMouseClicked="#handleListviewChat" BorderPane.alignment="CENTER" />
+   </right>
+   <bottom>
+      <TextField fx:id="txtInputChat" onAction="#handleTextInputChat" promptText="Mesaj yazın..." BorderPane.alignment="CENTER">
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </TextField>
+   </bottom>
+   <top>
+      <Pane BorderPane.alignment="CENTER">
+         <children>
+            <CheckBox fx:id="chkBroadcast" text="Broadcast" layoutX="10.0" layoutY="10.0" />
+         </children>
+      </Pane>
+   </top>
+</BorderPane>
